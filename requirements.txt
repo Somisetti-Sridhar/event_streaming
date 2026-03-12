@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+websockets
+pydantic
+redis
+kafka-python
+asyncio-nats-client
+
