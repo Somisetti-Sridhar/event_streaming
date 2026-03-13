@@ -8,6 +8,3 @@ class LogConsumer:
         self.kafka = KafkaBroker()
         self.redis = RedisBroker()
 
-    def start(self):
-        for event in self.kafka.consume(settings.LOG_TOPIC):
-            self.redis.publish("logs", event)
